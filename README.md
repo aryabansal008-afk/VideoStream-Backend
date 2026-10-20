@@ -1,6 +1,6 @@
 # VideoStream Backend
 
-A scalable backend for a video streaming platform built with Node.js, Express.js, MongoDB and Mongoose. The project provides RESTful APIs for authentication, video management, playlists, comments, likes, subscriptions, tweets and channel analytics.
+A scalable backend for a video streaming platform built with Node.js, Express.js, MongoDB, and Mongoose. The project provides RESTful APIs for authentication, video management, playlists, comments, likes, subscriptions, tweets and channel analytics.
 
 ## Features
 
