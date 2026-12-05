@@ -48,8 +48,8 @@ A scalable backend for a video streaming platform built with Node.js, Express.js
 
 ### Playlists
 
-* Create playlist
-* Update playlist
+* Create playlists
+* Update playlists
 * Delete playlist
 * Get playlist by ID
 * Get user playlists
